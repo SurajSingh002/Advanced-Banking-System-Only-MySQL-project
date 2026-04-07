@@ -1,0 +1,18 @@
+Advance Banking System - MySQL Project
+
+Requirements:
+- MySQL Server installed
+- MySQL Workbench (optional)
+
+Steps to Run:
+1. Open MySQL Workbench or CLI
+2. Create database:
+   CREATE DATABASE banking_system;
+
+3. Use database:
+   USE banking_system;
+
+4. Run the provided SQL file:
+   SOURCE banking_system.sql;
+
+5. Tables and sample data will be created automatically.
