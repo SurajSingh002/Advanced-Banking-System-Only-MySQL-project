@@ -1,13 +1,46 @@
-# Advanced Banking System (MySQL)
+# 🏦 Advance Banking System (MySQL Project)
 
-This project is a MySQL-based Banking System designed to manage customer accounts, transactions, and banking data efficiently.
+## 👋 About Me
+Hi, I'm Suraj Singh, a B.Tech graduate aspiring Data Science Engineer.
 
-## 🚀 Key Features
-* *Account Management:* Creating and managing customer accounts.
-* *Transaction Tracking:* Recording deposits, withdrawals, and transfers.
-* *Database Schema:* Structured tables for optimized data retrieval.
+## 📌 Project Overview
+This project is a database-driven banking system implemented using MySQL. It simulates core banking operations such as account management, transactions, deposits, withdrawals, and balance tracking.
 
-## 🛠️ How to Setup
-1. Download the Banking System.sql file.
-2. Open MySQL Workbench or Command Line.
-3. Import the file using: source Banking System.sql;
+## 🎯 Objectives
+- Design and implement a relational database for banking operations  
+- Manage customer accounts and transactions efficiently  
+- Perform CRUD operations using SQL  
+- Ensure data integrity using constraints and relationships  
+
+## 🧱 Database Design
+The project includes the following main components:
+
+- *Customers Table* → Stores customer details  
+- *Accounts Table* → Stores account information  
+- *Transactions Table* → Tracks deposits, withdrawals, and transfers  
+
+Relationships:
+- One customer can have multiple accounts  
+- One account can have multiple transactions  
+
+## ⚙️ Features
+- Create new customer accounts  
+- Deposit and withdraw money  
+- View account balance  
+- Track transaction history  
+- Perform fund transfers between accounts  
+
+## 🧪 SQL Concepts Used
+- DDL (CREATE, ALTER, DROP)  
+- DML (INSERT, UPDATE, DELETE)  
+- Joins  
+- Constraints (PRIMARY KEY, FOREIGN KEY)  
+- Indexing  
+- Aggregations  
+
+## 🛠️ Tools & Technologies
+- MySQL  
+- MySQL Workbench / CLI  
+- SQL  
+
+## 📁 Project Structure
