@@ -1,7 +1,7 @@
 # 🏦 Advance Banking System (MySQL Project)
 
 ## 👋 About Me
-Hi, I'm Suraj Singh, a B.Tech graduate aspiring Data Science Engineer.
+Hi, I'm Suraj Singh, B.Tech graduate (2026) Aspiring Data Analyst.
 
 ## 📌 Project Overview
 This project is a database-driven banking system implemented using MySQL. It simulates core banking operations such as account management, transactions, deposits, withdrawals, and balance tracking.
